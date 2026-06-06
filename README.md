@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+Kazi MD Shams Aryan<br> United Kingdom   shamsaryan1994@gmail.com   +447596945447   kazi-md-shams-aryan-5b7499328<br>SUMMARY<br>Computer Science undergraduate at University of Greenwich (86% first year) with production experience shipping TypeScript/NestJS backend systems at OoNt, a UK lifestyle super-app. Skilled in full-stack development across Python and React, with hands-on AI integration experience recognised at a Google-judged hackathon<br><br>EXPERIENCE<br>Software engineer                                                                                                                                  May 2026-Present<br>Remote | OONT<br>	<br>•	Developed and shipped a RESTful coupon endpoint for OoNt's UK lifestyle super-app in TypeScript/NestJS, securing the mailer and category modules with JWT authentication guards to enforce role-based access control across the platform.<br>•	Migrated the transactional email service from Gmail SMTP to Brevo, refactoring the mailer module end-to-end in TypeScript to improve deliverability, scalability, and third-party email management for a production multi-vendor application.<br>•	Owned vendor-side data operations and documentation, cataloguing 100+ grocery product entries into the platform's database and authoring technical Confluence documentation to standardise onboarding and API workflows for the vendor-facing system.<br>Software Engineering Job Simulation<br>Wells Fargo	<br>•	Understood relevant requirements for building a system to manage financial portfolios<br>•	Figured out what data the system needed to keep track of<br>•	Drafted a visual representation of the data as an entity relationship diagram (ERD)<br>•	Used the IntelliJ developer application to implement the ERD and published it to GitHub.<br>PROJECT<br>AI COO – Google ADC Hackathon University Project<br>Personal project<br>•	Built a full-stack AI-powered Google Workspace assistant targeting users with ADHD, dyslexia, and low vision, integrating Gmail and Google Calendar APIs to automate task management and scheduling through a React/Vite and Tailwind CSS frontend. <br>•	Engineered a Python FastAPI backend with Gemini 2.0 Flash for AI-driven email summarisation and calendar insights, resolving API latency and rate limiting through prompt batching to ensure responsive performance.<br>•	Designed and presented a production-ready accessibility tool to Google engineer judges, demonstrating end-to-end ownership from architecture and API integration to UX-focused feature design and pitch delivery.<br>Banserra — Financial Insights Platform<br>Personal project<br>•	 Built a full-stack financial insights MVP enabling users to securely connect bank accounts via Plaid and TrueLayer OAuth, with automated transaction syncing and multi-institution support. <br>•	Engineered a FastAPI backend with PostgreSQL to store and process time-series transaction data, implementing RESTful APIs for categorization, aggregation, and financial trend computation. <br>•	Developed an interactive Next.js dashboard featuring spending breakdowns, category visualizations, and time-series analysis, with secure OAuth 2.0 authentication flows throughout.<br>EDUCATION<br>Bachelors of Science in Computer science<br>University of Greenwich • London,UK • 2025-2028<br>First year overall: 86%<br>AWARDS & HONORS<br>2nd place<br>Maaglobal • 2025<br>•	Secured second position in Maaglobal hackathon that raised £165 in 12 hours, helping 82 mothers in need in developing countries.<br>SKILLS<br>Languages: TypeScript, Python, JavaScript, SQL<br>Backend: NestJS, FastAPI, REST APIs, JWT Auth, OAuth 2.0, PostgreSQL<br>Frontend: React, Vite, Tailwind CSS<br>Tools: Git, Postman, Confluence, Brevo, Plaid, Gemini API<br>
 
-<!--
-**9ren4/9ren4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Kazi MD Shams Aryan) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shamsaryan1994@gmail.com) 
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=9ren4&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=9ren4&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=9ren4&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=9ren4&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+
+---
+[![](https://komarev.com/ghpvc/?username=9ren4&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
