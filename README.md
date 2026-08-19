@@ -23,7 +23,7 @@
 ### 🧑‍💻 About Me
 
 - 🎓 Computer Science undergraduate at **University of Greenwich** (86% first year)
-- 💼 Currently a **Software Engineer at OoNt** — shipping production TypeScript/NestJS backend systems for a UK lifestyle super-app
+- 💼 Completed a **Software Engineering Internship at OoNt** — shipped production TypeScript/NestJS backend systems for a UK lifestyle super-app
 - 🤖 Building AI-integrated products — recognised at a **Google-judged hackathon**
 - 🏦 Building **Banserra**, a full-stack financial insights platform with Plaid/TrueLayer + Claude-powered AI agents
 - 🌍 Based in the United Kingdom
@@ -33,7 +33,7 @@
 
 ### 💼 Experience
 
-**Software Engineer** — OoNt · *May 2026 – Present* (Remote, London, UK)
+**Software Engineering Intern** — OoNt · *May 2026 – July 2026* (Remote, London, UK)
 - Developed and shipped a RESTful coupon endpoint in TypeScript/NestJS, securing mailer and category modules with JWT auth guards for role-based access control
 - Migrated the transactional email service from Gmail SMTP → Brevo, refactoring the mailer module end-to-end for improved deliverability and scalability
 - Owned vendor-side data operations — catalogued 100+ grocery product entries and authored Confluence documentation to standardise onboarding and API workflows
@@ -105,24 +105,6 @@ Built a solution that helped raise £165 in 12 hours for 82 mothers in need in d
   <img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
   <img src="https://img.shields.io/badge/Claude%20API-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
   <img src="https://img.shields.io/badge/Cursor%20API-000000?style=for-the-badge&logo=cursor&logoColor=white" />
-</p>
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.shion.dev/api?username=9ren4&theme=dark&hide_border=false&include_all_commits=true&count_private=true" />
-  <img height="165" src="https://streak-stats.demolab.com/?user=9ren4&theme=dark&hide_border=false" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=9ren4&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" />
-</p>
-
-### 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=9ren4&theme=radical&no-frame=false&no-bg=true&margin-w=4" />
 </p>
 
 ---
