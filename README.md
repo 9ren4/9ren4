@@ -1,123 +1,194 @@
-<h1 align="center">Hi 👋, I'm Kazi MD Shams Aryan</h1>
-<h3 align="center">Software Engineer · CS Undergrad @ University of Greenwich · Building full-stack + AI-powered products</h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Shipping+TypeScript%2FNestJS+in+production;Building+AI+agents+with+Claude+%26+Gemini;Full-stack+dev+%7C+Python+%2B+React;Always+learning%2C+always+shipping" alt="Typing SVG" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Kazi%20MD%20Shams%20Aryan&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Software%20Engineer%20%C2%B7%20CS%20Undergrad%20%40%20University%20of%20Greenwich&descAlignY=55&descSize=16" width="100%" />
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/kazi-md-shams-aryan-5b7499328/">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:shamsaryan1994@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/9ren4">
-    <img src="https://img.shields.io/badge/GitHub-100000?logo=github&logoColor=white" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=9ren4&icon=0&color=0e75b6" alt="profile views" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Shipping+TypeScript%2FNestJS+in+production;Building+AI+agents+with+Claude+%26+Gemini;Full-stack+dev+%7C+Python+%2B+React+%2B+FastAPI;Fintech%2C+accessibility%2C+and+everything+in+between" alt="Typing SVG" />
+
+<br/>
+
+<a href="https://www.linkedin.com/in/kazi-md-shams-aryan-5b7499328/">
+  <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat-square&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:shamsaryan1994@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" />
+</a>
+<a href="https://github.com/9ren4">
+  <img src="https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white" />
+</a>
+<img src="https://img.shields.io/badge/Location-United%20Kingdom-2C5364?style=flat-square&logo=googlemaps&logoColor=white" />
+
+</div>
 
 ---
 
-### 🧑‍💻 About Me
+## 🧑‍💻 About Me
 
-- 🎓 Computer Science undergraduate at **University of Greenwich** (86% first year)
+```yaml
+name: Kazi MD Shams Aryan
+role: Software Engineer
+education: BSc Computer Science @ University of Greenwich (86% — Year 1)
+location: United Kingdom
+currently_building: Banserra — AI-powered financial insights platform
+interests: [full-stack engineering, AI agents, fintech, accessibility]
+open_to: Software Engineering Internships & Grad Roles 2027
+```
+
 - 💼 Completed a **Software Engineering Internship at OoNt** — shipped production TypeScript/NestJS backend systems for a UK lifestyle super-app
-- 🤖 Building AI-integrated products — recognised at a **Google-judged hackathon**
-- 🏦 Building **Banserra**, a full-stack financial insights platform with Plaid/TrueLayer + Claude-powered AI agents
-- 🌍 Based in the United Kingdom
-- ⚡ Fun fact: helped raise **£165 in 12 hours** for mothers in need, placing 2nd at MaaGlobal Hackathon
+- 🏦 Currently building **[Banserra](https://github.com/9ren4/Banserra)** — a fintech MVP with Plaid/TrueLayer OAuth and Claude-powered AI agents
+- 🤖 Love working at the intersection of **AI + real products** — recognised at a Google-judged hackathon
+- 🥈 Raised **£165 in 12 hours** for 82 mothers in need — 2nd place at MaaGlobal Hackathon
+- 💬 Ask me about **FastAPI, NestJS, OAuth flows, or wiring LLMs into production apps**
 
 ---
 
-### 💼 Experience
+## 💼 Experience
 
-**Software Engineering Intern** — OoNt · *May 2026 – July 2026* (Remote, London, UK)
-- Developed and shipped a RESTful coupon endpoint in TypeScript/NestJS, securing mailer and category modules with JWT auth guards for role-based access control
-- Migrated the transactional email service from Gmail SMTP → Brevo, refactoring the mailer module end-to-end for improved deliverability and scalability
-- Owned vendor-side data operations — catalogued 100+ grocery product entries and authored Confluence documentation to standardise onboarding and API workflows
+<table>
+<tr>
+<td width="180" valign="top">
+<b>OoNt</b><br/>
+<sub>Software Engineering Intern</sub><br/>
+<sub><i>May – Jul 2026</i></sub><br/>
+<sub>London, UK · Remote</sub>
+</td>
+<td valign="top">
 
-**Operations Job Simulation** — Goldman Sachs *(Virtual)* · *August 2026*
-- Analyzed financial data and identified issues in trade settlements and asset transfers for high net worth clients
-- Applied operational risk management and regulatory compliance best practices
+- Developed and shipped a **RESTful coupon endpoint** in TypeScript/NestJS, securing the mailer and category modules with **JWT auth guards** for role-based access control
+- Migrated the transactional email service from **Gmail SMTP → Brevo**, refactoring the mailer module end-to-end for improved deliverability and scalability
+- Owned vendor-side data operations — catalogued **100+ product entries** and authored Confluence documentation to standardise onboarding and API workflows
 
----
-
-### 🚀 Projects
-
-#### 🏦 [Banserra — Financial Insights Platform](https://github.com/9ren4/Banserra)
-*Personal project · Feb 2026 – Present*
-> Full-stack fintech MVP connecting bank accounts via **Plaid & TrueLayer OAuth**, with automated transaction syncing and multi-institution support.
-- ⚙️ FastAPI + PostgreSQL backend processing time-series transaction data via RESTful APIs (categorization, aggregation, trend computation)
-- 📊 Interactive Next.js dashboard with spending breakdowns and category visualizations
-- 🧠 Integrated **Claude-powered AI agents** to deliver automated financial insights and personalized spending recommendations
-
-#### 🧠 AI COO — Google ADC Hackathon Project
-*University project · March 2026*
-> Full-stack AI-powered Google Workspace assistant built for users with ADHD, dyslexia, and low vision.
-- 🔗 Integrated Gmail & Google Calendar APIs for automated task management and scheduling, on a React/Vite + Tailwind frontend
-- ⚡ Python FastAPI backend with **Gemini 2.0 Flash** for AI-driven email summarization and calendar insights, using prompt batching to solve latency/rate-limit issues
-- 🏆 Presented to Google engineer judges — end-to-end ownership from architecture to pitch delivery
+</td>
+</tr>
+</table>
 
 ---
 
-### 🏆 Awards
+## 🚀 Projects
 
-🥈 **2nd Place — MaaGlobal Hackathon** *(Dec 2025)*
-Built a solution that helped raise £165 in 12 hours for 82 mothers in need in developing countries.
+<table>
+<tr>
+<td width="50%" valign="top">
 
----
+### 🏦 [Banserra](https://github.com/9ren4/Banserra)
+**Financial Insights Platform** · *Feb 2026 – Present*
 
-### 🛠️ Tech Stack
+Full-stack fintech MVP that securely connects bank accounts and turns raw transactions into intelligent, personalised insights.
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Racket-9F1D20?style=for-the-badge&logo=racket&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" />
-</p>
-<p align="left">
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
-  <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
-</p>
-<p align="left">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/REST%20APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/JWT%20Auth-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
-  <img src="https://img.shields.io/badge/OAuth%202.0-3C3C3D?style=for-the-badge&logo=auth0&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
-  <img src="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white" />
-</p>
-<p align="left">
-  <img src="https://img.shields.io/badge/Plaid-000000?style=for-the-badge&logo=plaid&logoColor=white" />
-  <img src="https://img.shields.io/badge/Brevo-0B996E?style=for-the-badge&logo=sendinblue&logoColor=white" />
-  <img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
-  <img src="https://img.shields.io/badge/Claude%20API-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cursor%20API-000000?style=for-the-badge&logo=cursor&logoColor=white" />
-</p>
+- 🔐 **Plaid & TrueLayer OAuth** — automated transaction syncing with multi-institution support
+- ⚙️ **FastAPI + PostgreSQL** backend processing time-series data via RESTful APIs for categorisation, aggregation, and trend computation
+- 📊 Interactive **Next.js** dashboard with spending breakdowns and category visualisations
+- 🧠 **Claude-powered AI agents** delivering automated financial insights and spending recommendations
+
+`FastAPI` `PostgreSQL` `Next.js` `Plaid` `TrueLayer` `Claude API` `OAuth 2.0`
+
+</td>
+<td width="50%" valign="top">
+
+### 🧠 AI COO
+**Google ADC Hackathon Project** · *Mar 2026*
+
+AI-powered Google Workspace assistant built for users with ADHD, dyslexia, and low vision.
+
+- 🔗 Integrated **Gmail & Google Calendar APIs** to automate task management and scheduling
+- ⚡ **Python FastAPI** backend with **Gemini 2.0 Flash** for email summarisation and calendar insights
+- 🎯 Solved API latency and rate limiting through **prompt batching** for responsive performance
+- 🏆 Presented to **Google engineer judges** — full ownership from architecture to pitch
+
+`FastAPI` `Gemini 2.0` `React` `Vite` `Tailwind CSS`
+
+</td>
+</tr>
+</table>
 
 ---
 
-### 📫 Let's Connect
+## 🏆 Awards & Recognition
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/kazi-md-shams-aryan-5b7499328/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="mailto:shamsaryan1994@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Reach%20Out-red?style=for-the-badge&logo=gmail" />
-  </a>
-</p>
+<div align="center">
 
-<p align="center"><i>Proudly built with a bit of markdown magic ✨</i></p>
+| 🏅 Award | 🗓️ When | ✨ Highlight |
+|:---|:---|:---|
+| **🥈 2nd Place — MaaGlobal Hackathon** | Dec 2025 | Raised **£165 in 12 hours**, helping **82 mothers** in developing countries |
+| **🎯 Google ADC Hackathon** | Mar 2026 | Built & pitched an accessibility-first AI tool to **Google engineer judges** |
+| **📚 86% — First Year, BSc Computer Science** | 2026 | University of Greenwich |
+
+</div>
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,typescript,javascript,bash&theme=dark" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Racket-9F1D20?style=for-the-badge&logo=racket&logoColor=white" />
+
+**Frameworks & Libraries**
+
+<img src="https://skillicons.dev/icons?i=nestjs,fastapi,react,nextjs,vite,tailwind,wordpress&theme=dark" />
+<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=python&logoColor=white" />
+
+**Databases & Backend**
+
+<img src="https://skillicons.dev/icons?i=postgres&theme=dark" />
+<img src="https://img.shields.io/badge/REST%20APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+<img src="https://img.shields.io/badge/OAuth%202.0-3C3C3D?style=for-the-badge&logo=auth0&logoColor=white" />
+
+**AI & APIs**
+
+<img src="https://img.shields.io/badge/Claude%20API-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" />
+<img src="https://img.shields.io/badge/Plaid-000000?style=for-the-badge&logo=plaid&logoColor=white" />
+<img src="https://img.shields.io/badge/Brevo-0B996E?style=for-the-badge&logo=sendinblue&logoColor=white" />
+
+**Tools & Workflow**
+
+<img src="https://skillicons.dev/icons?i=git,github,postman&theme=dark" />
+<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
+<img src="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white" />
+
+</div>
+
+---
+
+## 👀 Profile Views
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=9ren4&label=Profile%20Views&color=00d9ff&style=for-the-badge" alt="profile views" />
+
+<sub><i>Thanks for stopping by — you're visitor number above ☝️</i></sub>
+
+</div>
+
+---
+
+## 📫 Let's Connect
+
+<div align="center">
+
+I'm always up for talking about **fintech, AI agents, or interesting engineering problems**.<br/>
+Currently open to **Software Engineering Internships & Graduate Roles**.
+
+<br/>
+
+<a href="https://www.linkedin.com/in/kazi-md-shams-aryan-5b7499328/">
+  <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:shamsaryan1994@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://github.com/9ren4">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" width="100%" />
+
+</div>
